@@ -1,0 +1,61 @@
+body {
+  height: 100vh;
+}
+.form-control {
+  border-color: blueviolet;
+}
+
+.btn {
+  border-color: blueviolet;
+  color: blueviolet;
+}
+
+.text-center .btn {
+  color: white;
+  background-color: black;
+  border: none;
+}
+
+.card {
+  cursor: pointer;
+  transition: 0.5s;
+}
+.card:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 20px rgba(175, 141, 255, 0.5);
+}
+footer {
+  background-color: rgba(238, 194, 255, 0.671);
+}
+.first-line {
+  border-bottom: solid 1px #392d23;
+}
+.second-line a {
+  color: #000;
+  text-decoration: none;
+}
+.third-line {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .card:hover {
+    transform: scale(1.02);
+  }
+}
+
+@media screen and (max-width: 48rem) {
+  .first-line {
+    text-align: center;
+  }
+  .second-line {
+    padding: 0 2rem;
+    border-bottom: solid 1px #392d23;
+  }
+  .second-img {
+    display: none;
+  }
+  .third-line {
+    display: block;
+  }
+}
